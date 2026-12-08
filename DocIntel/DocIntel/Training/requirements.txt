@@ -1,6 +1,0 @@
-# Python 3.10 or 3.11 (TensorFlow 2.15 does not support 3.12+).
-# TF 2.15 is the last release where tf.keras is Keras 2, which coremltools converts reliably.
-tensorflow==2.15.1
-coremltools>=8.0,<9
-numpy<2
-pillow
